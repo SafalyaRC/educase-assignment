@@ -1,6 +1,6 @@
 # Educase Assignment
 
-A simple full-stack React (Vite) project built as part of an assignment.  
+A simple React (Vite) project built as part of an assignment.  
 The project includes authentication pages, navigation with React Router, and reusable UI components.
 
 ---
@@ -55,3 +55,4 @@ npm run dev
 ```
 http://localhost:5173
 ```
+
